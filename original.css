@@ -1,0 +1,131 @@
+/*
+
+Required Style Rules:
+
+1. Font properties:
+   - font-size
+   - font-style
+   - font-weight
+
+2. Text properties:
+   - color
+   - text-align
+
+3. Box model properties:
+   - margin
+   - margin-top
+   - margin-bottom
+   - padding
+   - padding-bottom
+   - padding-left
+
+4. Positioning properties:
+   - position
+   - top
+   - right
+
+5. Background properties:
+   - background-color
+
+6. Border properties:
+   - border
+   - border-bottom
+   - border-left
+   - border-radius
+
+7. List properties:
+   - list-style-type
+
+8. Pseudo-classes:
+   - :nth-child(odd)
+   - :nth-child(even)
+
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    max-width: 800px;
+    background-color: #f0f0f0;
+}
+
+section {
+   background-color: white;
+   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#example {
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+#scroll-button {
+   text-decoration: none;
+   border-radius: 50%;
+   cursor: pointer;
+   z-index: 1000;
+}
+
+header{
+   background-color: #333333;
+   color:white;
+   padding: 5px;
+   border-radius: 10px;
+   margin-bottom: 30px;
+   overflow: hidden;
+}
+
+header a {
+   float:right;
+   
+}
+
+header h1{
+   margin-left: 15px;
+}
+section{
+   border-radius: 10px;
+   padding: 10px;
+   margin-bottom: 20px;
+}
+section #intro{
+   font-style: italic;
+}
+section h2{
+   border-bottom: 3px solid #447fc7;
+}
+.emoji{
+   font-size: 20px;
+   float: right;
+}
+.specificity-list span{
+   color: red;
+}
+.specificity-list li{
+   background-color: rgb(220, 214, 205);
+   margin-bottom: 5px;
+   list-style-type: none;
+   padding: 5px;
+   border-left: 6px solid blue;
+}
+.specificity-list{
+   padding: 0px;
+}
+#example{
+   padding: 20px;
+   background-color: rgb(182, 182, 224);
+   border-radius: 5px;
+   border: 2px solid rgb(111, 191, 228)
+}
+#scroll-button{
+   float: right;
+   font-size: 30px;
+   position: fixed;
+   bottom: 0px;
+   right: 0px;;
+}
+footer{
+   text-align: center;
+}
+
